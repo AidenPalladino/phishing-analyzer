@@ -1,0 +1,32 @@
+From: "harborlinebank.test Security" <alerts@harb0rline-secure.test>
+Reply-To: account-recovery@quickmail-help.test
+Return-Path: <bounce@bulk-sender-77.test>
+To: student@university.test
+Subject: URGENT: Your account has been suspended
+Date: Mon, 23 Nov 2026 03:14:00 -0500
+Authentication-Results: mx.university.test; spf=fail smtp.mailfrom=bulk-sender-77.test; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY1"
+
+--BOUNDARY1
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We detected unusual activity on your account and it has been suspended.
+You must verify your account within 24 hours or it will be permanently closed.</p>
+<p>To restore access, <a href="http://203.0.113.45/harborline/login.php">Sign in to verify</a>
+and enter your password and credit card number to confirm your identity.</p>
+<p>You can also use this secure link: <a href="https://bit.ly/3hb-restore">https://www.harborlinebank.test/secure</a></p>
+<p>Failure to comply will result in account closure.</p>
+<p>Harborline Bank Security Team</p>
+</body></html>
+
+--BOUNDARY1
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="Statement_Nov2026.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHBsYWNlaG9sZGVyLCBub3QgYSByZWFsIHByb2dyYW0uCg==
+
+--BOUNDARY1--

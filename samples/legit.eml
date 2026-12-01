@@ -1,0 +1,17 @@
+From: "Harborline Bank" <statements@harborlinebank.test>
+Return-Path: <statements@harborlinebank.test>
+To: student@university.test
+Subject: Your November statement is ready
+Date: Wed, 25 Nov 2026 10:30:00 -0500
+Authentication-Results: mx.university.test; spf=pass smtp.mailfrom=harborlinebank.test; dkim=pass header.d=harborlinebank.test; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Hi Aiden,</p>
+<p>Your November statement is now available. You can view it any time by signing in
+to online banking at <a href="https://www.harborlinebank.test/statements">harborlinebank.test/statements</a>
+or through the Harborline mobile app.</p>
+<p>We will never ask for your password or card number by email.</p>
+<p>Thanks for banking with us,<br>Harborline Bank</p>
+</body></html>

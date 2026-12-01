@@ -1,0 +1,33 @@
+From: "Ridgefield IT Help Desk" <it-support@ridgefield-helpdesk.test>
+Return-Path: <it-support@ridgefield-helpdesk.test>
+To: aiden@ridgefield.test
+Subject: Action required: password expiration notice
+Date: Tue, 24 Nov 2026 09:02:00 -0500
+Authentication-Results: mx.ridgefield.test; spf=softfail smtp.mailfrom=ridgefield-helpdesk.test; dkim=pass; dmarc=none
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="ALT2"
+
+--ALT2
+Content-Type: text/plain; charset="utf-8"
+
+Hi Aiden,
+
+Your network password will expire today. To keep access to email and shared drives, please reset your password using the employee portal below.
+
+https://portal.ridgefield.test/password-reset
+
+Thank you,
+Ridgefield IT Help Desk
+
+--ALT2
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Hi Aiden,</p>
+<p>Your network password will expire today. To keep access to email and shared drives,
+please reset your password using the employee portal below.</p>
+<p><a href="https://ridgefield-sso-login.test/reset?user=aiden">https://portal.ridgefield.test/password-reset</a></p>
+<p>Thank you,<br>Ridgefield IT Help Desk</p>
+</body></html>
+
+--ALT2--
